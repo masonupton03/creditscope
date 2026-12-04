@@ -239,3 +239,15 @@ date,item_id,item,source,asset_class,category,price,volume,net_change,pct_change
 2026-12-03,SPY,State Street SPDR S&P 500 ETF Trust,nasdaq-SPY,Stock,US large cap,739.19,34034923.037467,0.11,0.01,2026-12-03,After-Hours
 2026-12-03,TLT,iShares 20+ Year Treasury Bond ETF,nasdaq-TLT,Bond,Long Treasury,79.80,24062511.570821,-0.07,-0.09,2026-12-03,After-Hours
 2026-12-03,XLF,State Street Financial Select Sector SPDR ETF,nasdaq-XLF,Stock,Financials,56.60,38541013.694119,0.01,0.02,2026-12-03,After-Hours
+2026-12-04,AGG,iShares Core U.S. Aggregate Bond ETF,nasdaq-AGG,Bond,Broad market,95.2385,643.336577,0.0085,0.01,2026-12-04,Pre-Market
+2026-12-04,EEM,iShares MSCI Emerging Index Fund,nasdaq-EEM,Stock,Emerging markets,58.83,30344,-1.72,-2.84,2026-12-04,Pre-Market
+2026-12-04,EFA,iShares MSCI EAFE ETF,nasdaq-EFA,Stock,Developed international,101.61,0.913900,-0.40,-0.39,2026-12-04,Pre-Market
+2026-12-04,HYG,iShares iBoxx $ High Yield Corporate Bond ETF,nasdaq-HYG,Bond,High yield corporate,76.39,26611228.642882,0.06,0.08,2026-12-03,Pre-Market
+2026-12-04,IEF,iShares 7-10 Year Treasury Bond ETF,nasdaq-IEF,Bond,Intermediate Treasury,90.50,1061.401238,0.11,0.12,2026-12-04,Pre-Market
+2026-12-04,IWM,iShares Russell 2000 Index Fund,nasdaq-IWM,Stock,US small cap,275.51,59324.712975,-1.20,-0.43,2026-12-04,Pre-Market
+2026-12-04,LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,nasdaq-LQD,Bond,Investment grade corporate,102.9555,9.941251,-0.0145,-0.01,2026-12-04,Pre-Market
+2026-12-04,QQQ,"Invesco QQQ Trust, Series 1",nasdaq-QQQ,Stock,US growth,659.84,951429.403996,-12.32,-1.83,2026-12-04,Pre-Market
+2026-12-04,SHY,iShares 1-3 Year Treasury Bond ETF,nasdaq-SHY,Bond,Short Treasury,81.1632,34734.191367,0.0632,0.08,2026-12-04,Pre-Market
+2026-12-04,SPY,State Street SPDR S&P 500 ETF Trust,nasdaq-SPY,Stock,US large cap,734.0115,309168.542695,-5.1685,-0.70,2026-12-04,Pre-Market
+2026-12-04,TLT,iShares 20+ Year Treasury Bond ETF,nasdaq-TLT,Bond,Long Treasury,80.06,118253.826914,0.19,0.24,2026-12-04,Pre-Market
+2026-12-04,XLF,State Street Financial Select Sector SPDR ETF,nasdaq-XLF,Stock,Financials,57.06,138960.798100,0.46,0.81,2026-12-04,Pre-Market
