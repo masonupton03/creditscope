@@ -371,3 +371,14 @@ date,item_id,item,source,asset_class,category,price,volume,net_change,pct_change
 2026-12-14,SPY,State Street SPDR S&P 500 ETF Trust,nasdaq-SPY,Stock,US large cap,709.4685,197041.314234,4.1785,0.59,2026-12-14,Global Trading Session
 2026-12-14,TLT,iShares 20+ Year Treasury Bond ETF,nasdaq-TLT,Bond,Long Treasury,81.83,220165.657065,0.05,0.06,2026-12-14,Global Trading Session
 2026-12-14,XLF,State Street Financial Select Sector SPDR ETF,nasdaq-XLF,Stock,Financials,54.73,12386.486652,0.42,0.77,2026-12-14,Global Trading Session
+2026-12-15,AGG,iShares Core U.S. Aggregate Bond ETF,nasdaq-AGG,Bond,Broad market,96.345,2086491.838206,-0.075,-0.08,2026-12-15,U.S. Trading Session
+2026-12-15,EEM,iShares MSCI Emerging Index Fund,nasdaq-EEM,Stock,Emerging markets,55.015,7240853.521053,-0.6633,-1.19,2026-12-15,U.S. Trading Session
+2026-12-15,EFA,iShares MSCI EAFE ETF,nasdaq-EFA,Stock,Developed international,96.275,4179623.959345,-0.6545,-0.68,2026-12-15,U.S. Trading Session
+2026-12-15,HYG,iShares iBoxx $ High Yield Corporate Bond ETF,nasdaq-HYG,Bond,High yield corporate,76.07,4461299.008066,-0.03,-0.04,2026-12-15,U.S. Trading Session
+2026-12-15,IEF,iShares 7-10 Year Treasury Bond ETF,nasdaq-IEF,Bond,Intermediate Treasury,91.955,2910587.139510,-0.075,-0.08,2026-12-15,U.S. Trading Session
+2026-12-15,LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,nasdaq-LQD,Bond,Investment grade corporate,103.86,989890.014296,-0.14,-0.13,2026-12-15,U.S. Trading Session
+2026-12-15,QQQ,"Invesco QQQ Trust, Series 1",nasdaq-QQQ,Stock,US growth,632.895,11451408.617500,1.095,0.17,2026-12-15,U.S. Trading Session
+2026-12-15,SHY,iShares 1-3 Year Treasury Bond ETF,nasdaq-SHY,Bond,Short Treasury,81.465,1102703.426568,0.015,0.02,2026-12-15,U.S. Trading Session
+2026-12-15,SPY,State Street SPDR S&P 500 ETF Trust,nasdaq-SPY,Stock,US large cap,695.48,13020099.957956,-1.95,-0.28,2026-12-15,U.S. Trading Session
+2026-12-15,TLT,iShares 20+ Year Treasury Bond ETF,nasdaq-TLT,Bond,Long Treasury,82.03,9917726.430483,-0.31,-0.38,2026-12-15,U.S. Trading Session
+2026-12-15,XLF,State Street Financial Select Sector SPDR ETF,nasdaq-XLF,Stock,Financials,53.19,14591201.895585,-0.47,-0.88,2026-12-15,U.S. Trading Session

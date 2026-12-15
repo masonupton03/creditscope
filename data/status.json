@@ -1,8 +1,8 @@
 {
-  "run_time": "2026-12-14T09:41:55Z",
+  "run_time": "2026-12-15T15:44:08Z",
   "first_run_date": "2026-11-14",
-  "days_with_success": 31,
-  "items": 12,
+  "days_with_success": 32,
+  "items": 11,
   "new_today": [],
   "gone_today": [],
   "sources": [
@@ -18,8 +18,8 @@
     },
     {
       "name": "nasdaq-IWM",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-EFA",
