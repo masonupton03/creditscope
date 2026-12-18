@@ -1,70 +1,70 @@
 {
-  "run_time": "2026-12-17T01:55:31Z",
+  "run_time": "2026-12-18T00:59:48Z",
   "first_run_date": "2026-11-14",
   "days_with_success": 34,
-  "items": 12,
+  "items": 0,
   "new_today": [],
   "gone_today": [],
   "sources": [
     {
       "name": "nasdaq-SPY",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-QQQ",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-IWM",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-EFA",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-EEM",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-XLF",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-SHY",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-IEF",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-TLT",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-AGG",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-LQD",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nasdaq-HYG",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     }
   ]
 }
