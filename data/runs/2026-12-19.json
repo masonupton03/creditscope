@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-19",
+  "run_time": "2026-12-19T00:53:52Z",
+  "sources": [
+    {
+      "name": "nasdaq-SPY",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-QQQ",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-IWM",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-EFA",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-EEM",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-XLF",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-SHY",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-IEF",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-TLT",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-AGG",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-LQD",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    },
+    {
+      "name": "nasdaq-HYG",
+      "ok": false,
+      "count": 0,
+      "error": "download failed after 3 attempts: The read operation timed out"
+    }
+  ]
+}
